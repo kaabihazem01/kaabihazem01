@@ -24,40 +24,40 @@
 <line x1="48" x2="640" y1="326" y2="326" stroke="#232634" class="fade" style="animation-delay:1.20s"/>
 <rect x="58.7" y="324.0" width="28" height="2.0" rx="4" fill="#232634" class="grow" style="animation-delay:1.35s"/>
 <text x="72.7" y="315.0" font-size="13" fill="#9AA0B4" text-anchor="middle" class="m rise" style="animation-delay:1.80s">0</text>
-<text x="72.7" y="352.0" font-size="14" fill="#9AA0B4" text-anchor="middle" class="m rise" style="animation-delay:1.30s">Jan</text>
+<text x="72.7" y="352.0" font-size="14" fill="#9AA0B4" text-anchor="middle" class="m rise" style="animation-delay:1.30s">Feb</text>
 <rect x="108.0" y="324.0" width="28" height="2.0" rx="4" fill="#232634" class="grow" style="animation-delay:1.41s"/>
 <text x="122.0" y="315.0" font-size="13" fill="#9AA0B4" text-anchor="middle" class="m rise" style="animation-delay:1.86s">0</text>
-<text x="122.0" y="352.0" font-size="14" fill="#9AA0B4" text-anchor="middle" class="m rise" style="animation-delay:1.33s">Feb</text>
-<rect x="157.3" y="324.0" width="28" height="2.0" rx="4" fill="#232634" class="grow" style="animation-delay:1.47s"/>
-<text x="171.3" y="315.0" font-size="13" fill="#9AA0B4" text-anchor="middle" class="m rise" style="animation-delay:1.92s">0</text>
-<text x="171.3" y="352.0" font-size="14" fill="#9AA0B4" text-anchor="middle" class="m rise" style="animation-delay:1.36s">Mar</text>
-<rect x="206.7" y="315.4" width="28" height="10.6" rx="4" fill="#2DE2C8" fill-opacity=".78" class="grow" style="animation-delay:1.53s"/>
-<text x="220.7" y="306.4" font-size="13" fill="#9AA0B4" text-anchor="middle" class="m rise" style="animation-delay:1.98s">2</text>
-<text x="220.7" y="352.0" font-size="14" fill="#9AA0B4" text-anchor="middle" class="m rise" style="animation-delay:1.39s">Apr</text>
+<text x="122.0" y="352.0" font-size="14" fill="#9AA0B4" text-anchor="middle" class="m rise" style="animation-delay:1.33s">Mar</text>
+<rect x="157.3" y="315.4" width="28" height="10.6" rx="4" fill="#2DE2C8" fill-opacity=".78" class="grow" style="animation-delay:1.47s"/>
+<text x="171.3" y="306.4" font-size="13" fill="#9AA0B4" text-anchor="middle" class="m rise" style="animation-delay:1.92s">2</text>
+<text x="171.3" y="352.0" font-size="14" fill="#9AA0B4" text-anchor="middle" class="m rise" style="animation-delay:1.36s">Apr</text>
+<rect x="206.7" y="324.0" width="28" height="2.0" rx="4" fill="#232634" class="grow" style="animation-delay:1.53s"/>
+<text x="220.7" y="315.0" font-size="13" fill="#9AA0B4" text-anchor="middle" class="m rise" style="animation-delay:1.98s">0</text>
+<text x="220.7" y="352.0" font-size="14" fill="#9AA0B4" text-anchor="middle" class="m rise" style="animation-delay:1.39s">May</text>
 <rect x="256.0" y="324.0" width="28" height="2.0" rx="4" fill="#232634" class="grow" style="animation-delay:1.59s"/>
 <text x="270.0" y="315.0" font-size="13" fill="#9AA0B4" text-anchor="middle" class="m rise" style="animation-delay:2.04s">0</text>
-<text x="270.0" y="352.0" font-size="14" fill="#9AA0B4" text-anchor="middle" class="m rise" style="animation-delay:1.42s">May</text>
+<text x="270.0" y="352.0" font-size="14" fill="#9AA0B4" text-anchor="middle" class="m rise" style="animation-delay:1.42s">Jun</text>
 <rect x="305.3" y="324.0" width="28" height="2.0" rx="4" fill="#232634" class="grow" style="animation-delay:1.65s"/>
 <text x="319.3" y="315.0" font-size="13" fill="#9AA0B4" text-anchor="middle" class="m rise" style="animation-delay:2.10s">0</text>
-<text x="319.3" y="352.0" font-size="14" fill="#9AA0B4" text-anchor="middle" class="m rise" style="animation-delay:1.45s">Jun</text>
+<text x="319.3" y="352.0" font-size="14" fill="#9AA0B4" text-anchor="middle" class="m rise" style="animation-delay:1.45s">Jul</text>
 <rect x="354.7" y="324.0" width="28" height="2.0" rx="4" fill="#232634" class="grow" style="animation-delay:1.71s"/>
 <text x="368.7" y="315.0" font-size="13" fill="#9AA0B4" text-anchor="middle" class="m rise" style="animation-delay:2.16s">0</text>
-<text x="368.7" y="352.0" font-size="14" fill="#9AA0B4" text-anchor="middle" class="m rise" style="animation-delay:1.48s">Jul</text>
+<text x="368.7" y="352.0" font-size="14" fill="#9AA0B4" text-anchor="middle" class="m rise" style="animation-delay:1.48s">Aug</text>
 <rect x="404.0" y="324.0" width="28" height="2.0" rx="4" fill="#232634" class="grow" style="animation-delay:1.77s"/>
 <text x="418.0" y="315.0" font-size="13" fill="#9AA0B4" text-anchor="middle" class="m rise" style="animation-delay:2.22s">0</text>
-<text x="418.0" y="352.0" font-size="14" fill="#9AA0B4" text-anchor="middle" class="m rise" style="animation-delay:1.51s">Aug</text>
+<text x="418.0" y="352.0" font-size="14" fill="#9AA0B4" text-anchor="middle" class="m rise" style="animation-delay:1.51s">Sep</text>
 <rect x="453.3" y="324.0" width="28" height="2.0" rx="4" fill="#232634" class="grow" style="animation-delay:1.83s"/>
 <text x="467.3" y="315.0" font-size="13" fill="#9AA0B4" text-anchor="middle" class="m rise" style="animation-delay:2.28s">0</text>
-<text x="467.3" y="352.0" font-size="14" fill="#9AA0B4" text-anchor="middle" class="m rise" style="animation-delay:1.54s">Sep</text>
-<rect x="502.7" y="324.0" width="28" height="2.0" rx="4" fill="#232634" class="grow" style="animation-delay:1.89s"/>
-<text x="516.7" y="315.0" font-size="13" fill="#9AA0B4" text-anchor="middle" class="m rise" style="animation-delay:2.34s">0</text>
-<text x="516.7" y="352.0" font-size="14" fill="#9AA0B4" text-anchor="middle" class="m rise" style="animation-delay:1.57s">Oct</text>
-<rect x="552.0" y="104.0" width="28" height="222.0" rx="4" fill="#FF4FA3" class="grow" style="animation-delay:1.95s"/>
-<text x="566.0" y="95.0" font-size="13" fill="#E8EAF2" text-anchor="middle" class="m rise" style="animation-delay:2.40s">42</text>
-<text x="566.0" y="352.0" font-size="14" fill="#9AA0B4" text-anchor="middle" class="m rise" style="animation-delay:1.60s">Nov</text>
-<rect x="601.3" y="236.1" width="28" height="89.9" rx="4" fill="#2DE2C8" fill-opacity=".78" class="grow" style="animation-delay:2.01s"/>
-<text x="615.3" y="227.1" font-size="13" fill="#9AA0B4" text-anchor="middle" class="m rise" style="animation-delay:2.46s">17</text>
-<text x="615.3" y="352.0" font-size="14" fill="#9AA0B4" text-anchor="middle" class="m rise" style="animation-delay:1.63s">Dec</text>
+<text x="467.3" y="352.0" font-size="14" fill="#9AA0B4" text-anchor="middle" class="m rise" style="animation-delay:1.54s">Oct</text>
+<rect x="502.7" y="104.0" width="28" height="222.0" rx="4" fill="#FF4FA3" class="grow" style="animation-delay:1.89s"/>
+<text x="516.7" y="95.0" font-size="13" fill="#E8EAF2" text-anchor="middle" class="m rise" style="animation-delay:2.34s">42</text>
+<text x="516.7" y="352.0" font-size="14" fill="#9AA0B4" text-anchor="middle" class="m rise" style="animation-delay:1.57s">Nov</text>
+<rect x="552.0" y="236.1" width="28" height="89.9" rx="4" fill="#2DE2C8" fill-opacity=".78" class="grow" style="animation-delay:1.95s"/>
+<text x="566.0" y="227.1" font-size="13" fill="#9AA0B4" text-anchor="middle" class="m rise" style="animation-delay:2.40s">17</text>
+<text x="566.0" y="352.0" font-size="14" fill="#9AA0B4" text-anchor="middle" class="m rise" style="animation-delay:1.60s">Dec</text>
+<rect x="601.3" y="324.0" width="28" height="2.0" rx="4" fill="#232634" class="grow" style="animation-delay:2.01s"/>
+<text x="615.3" y="315.0" font-size="13" fill="#9AA0B4" text-anchor="middle" class="m rise" style="animation-delay:2.46s">0</text>
+<text x="615.3" y="352.0" font-size="14" fill="#9AA0B4" text-anchor="middle" class="m rise" style="animation-delay:1.63s">Jan</text>
 <line x1="668" x2="668" y1="96" y2="372" stroke="#232634" class="fade" style="animation-delay:1.30s"/>
 <text x="700.0" y="104.0" font-size="14" fill="#9AA0B4" letter-spacing="1.8" class="m rise" style="animation-delay:1.45s">CURRENT STREAK</text>
 <text x="700.0" y="154.0" font-size="54" fill="#E8EAF2" class="d rise" style="animation-delay:1.55s">0</text>
